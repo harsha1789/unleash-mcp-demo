@@ -1,0 +1,1 @@
+{"name":"unleash-mcp-demo","private":true,"type":"module","scripts":{"start":"node --env-file=.env checkout.js"},"dependencies":{"unleash-client":"^6.12.1"}}
